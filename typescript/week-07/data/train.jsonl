@@ -1,0 +1,3 @@
+{"messages":[{"role":"system","content":"Estimate a fair used-item price. Return JSON only."},{"role":"user","content":"Item: road bicycle; condition 8/10; age 2 years."},{"role":"assistant","content":"{\"estimatedPrice\":850,\"currency\":\"USD\"}"}]}
+{"messages":[{"role":"system","content":"Estimate a fair used-item price. Return JSON only."},{"role":"user","content":"Item: office laptop; condition 6/10; age 5 years."},{"role":"assistant","content":"{\"estimatedPrice\":300,\"currency\":\"USD\"}"}]}
+{"messages":[{"role":"system","content":"Estimate a fair used-item price. Return JSON only."},{"role":"user","content":"Item: carbon road bicycle; condition 9/10; age 1 year."},{"role":"assistant","content":"{\"estimatedPrice\":1500,\"currency\":\"USD\"}"}]}
